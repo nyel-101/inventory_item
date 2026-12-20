@@ -5,6 +5,7 @@ A project repository for inventory_item.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `inventory_item.py`
